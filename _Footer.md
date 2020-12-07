@@ -1,0 +1,1 @@
+*Visitez le site de ** [Microsoft] (https://www.microsoft.com/fr-fr)
